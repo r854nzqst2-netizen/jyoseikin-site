@@ -2,7 +2,7 @@
 const grantsData = [
   {
     id: 1,
-    title: '両立支援等助成金（育児休業等支援コース）',
+    title: '両立支援等助成金（柔軟な働き方選択支援コース）',
     industry: 'all',
     purpose: 'worklife',
     amount: '約30万円〜',
@@ -28,7 +28,7 @@ const grantsData = [
   },
   {
     id: 3,
-    title: 'キャリアアップ助成金（賃金規定等改定コース）',
+    title: 'キャリアアップ助成金（賃金規定改定コース）',
     industry: 'all',
     purpose: 'improvement',
     amount: '1事業所最大600万円等',
@@ -41,10 +41,10 @@ const grantsData = [
   },
   {
     id: 4,
-    title: 'IT導入補助金（通常枠・デジタル化基盤導入枠）',
+    title: '介護テクノロジー導入支援金',
     industry: 'all',
     purpose: 'it_tool',
-    amount: '最大450万円',
+    amount: '最大250万円',
     desc: '介護記録ソフトやシフト管理システム等のITツール導入を支援する補助金です。業務効率化や現場の負担軽減に活用できます。',
     tag: 'IT導入',
     difficulty: '★★★★☆',
@@ -67,7 +67,7 @@ const grantsData = [
   },
   {
     id: 6,
-    title: '人材確保等支援助成金（介護福祉機器助成コース）',
+    title: '人材開発支援助成金（事業展開等リスキリング支援コース）',
     industry: 'facility',
     purpose: 'equipment',
     amount: '上限150万円',
